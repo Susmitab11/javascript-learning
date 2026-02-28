@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Number Analyzer- based on Loops</title>
+</head>
+<body>
+	<script>
+	/*Write a program that:
+	Prints numbers from 1 to 20
+	If number is divisible by 3 → print "Fizz"
+	If number is divisible by 5 → print "Buzz"
+	If divisible by both → print "FizzBuzz"
+	Skip number 13 completely (do not print it)*/
+	
+	/*var num=1;
+	while(num<=20){
+		if(num==13){
+			num++;
+			continue;
+
+	}
+		else if(num%3==0 && num%5==0){
+			document.write("FizzBuzz" + "<br>");
+		}
+		else if(num%3==0){
+			document.write("Fizz" +"<br>");
+			
+		}
+		else if(num%5==0){
+			document.write("Buzz"+"<br>");
+		}
+		else{
+			document.write(num + "<br>");
+		}
+		num++;
+	}*/
+	
+	//Smart Number Analyzers
+		/*Loop from 1 to 30.
+	Rules:
+	Skip 13
+	If divisible by 3 → print "Fizz"
+	If divisible by 5 → print "Buzz"
+	If divisible by 7 → print "Seven"
+	If divisible by both 3 and 5 → "FizzBuzz"
+	Otherwise print number*/
+	
+	var num=1;
+	while(num<=50){
+		if(num==13){
+			num++;
+			continue;
+		}
+		else if(num%3==0 && num%5==0 && num%7==0){
+			document.write("FizzBuzzSeven<br>"); // we have check most specific condition order thats why we have add it.//
+		}
+		else if(num%3==0 && num%5==0){
+			document.write("FizzBuzz<br>");
+		}
+		else if(num%3==0 && num%7==0){
+			document.write("FizzSeven<br>");
+		}
+		else if(num%5==0 && num%7==0){
+			document.write("BuzzSeven<br>");
+		}
+		else if(num%3==0){
+			document.write("Fizz<br>");
+		}
+		else if(num%5==0){
+			document.write("Buzz<br>");
+		}
+		else if(num%7==0){
+			document.write("Seven<br>");
+		}
+		else{
+			document.write(num +"<br>");
+		}
+		num++;
+		
+	}
+	
+	</script>
+</body>
+</html>
