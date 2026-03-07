@@ -1,0 +1,64 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Day_4 - Nested if-else</title>
+</head>
+<body>
+	<script>
+	//Problem 1: Movie theatre entry
+	/*Rules:
+	If age < 18 → Entry denied
+	If age ≥ 18:
+	If show is housefull → Wait
+	Else → Allow entry*/
+	
+	/*
+	Step 1: Check age
+	Step 2:If age is less than 18 → Entry denied
+	Else (age ≥ 18):
+	Check show status
+	If show is housefull → Wait
+	Else → Allow entry
+	*/
+	
+	/*var age;
+	var total_seats=100;
+	var booked_seats=85;
+	age=parseInt(prompt("Enter age: "));
+	seat=parseInt(prompt("Please Enter seat numbers to book: "));
+	if (age<18){
+		document.write("Entry denied");
+	}
+	else{
+		if(booked_seats+seat<=total_seats){
+		document.write("Welcome! You can book your seats.")
+		}
+		else{
+			document.write("Sorry the show is housefull. Please wait for another show");
+			booked_seats +=seat;
+		}
+		
+	}*/
+	
+	//Problem 2: Website Access
+	/*Rules (in words):
+	First check if the user is registered
+	Then check if the user is verified*/
+	
+	var isRegistered = true;
+	var isVerified= false;
+	
+	if(isRegistered){
+		if(isVerified){
+			document.write('Access Granted');
+		}
+		else{
+			document.write('Please first verify your account');
+		}
+	}
+	else{
+		document.write('Please Register First: ')
+	}
+	</script>
+</body>
+</html>

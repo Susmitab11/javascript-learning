@@ -1,0 +1,94 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Decision control - practice Examples 3</title>
+</head>
+<body>
+	<script>
+		//Print grade based on marks ≥ 90 → A;≥ 75 → B;≥ 60 → C;else → Fail
+		/*var marks;
+		marks=parseFloat(prompt("Enter Marks: "));
+		if (marks>=90){
+			document.write("Grade:A");
+		}
+		else if(marks>=75){
+			document.write("Grade:B");
+		}
+		else if(marks>=60){
+			document.write("Grade:C");
+		}
+		else{
+			document.write("Fail!!");
+		}*/
+		// Example 2: Take a number and print number is positive, negative or zero;
+		/*var num;
+		num=parseInt(prompt("Enter a number: "));
+		if (num<0){
+			document.write(num +" is Negative!");
+		}
+		else if(num>0){
+			document.write(num +" is Positive!");
+		}
+		else if(num==0){
+			document.write("it is Zero!!");
+		
+		}*/
+		// Take a age number print category;
+		/*var age;
+		age=parseInt(prompt("Enter your age: "));
+		if(age <13){
+			document.write("your are child!!");
+		}
+		else if(age>=13 && age<=19){
+			document.write("You are teenager!!");	
+		}
+		else if(age>=20&&age<=59){
+			document.write("You are adult!!");
+		}
+		else if(age>=60){
+			document.write("You are Senior!!");
+		}*/
+		//Take electricity units and calculate bill category:
+		/*var electricity_unit;
+		electricity_unit=parseInt(prompt("Enter your electricity Unit: "));
+		if(electricity_unit<=100){
+			document.write("Low Usage");
+		}
+		else if(electricity_unit>=101 && electricity_unit<=300){
+			document.write("Medium Usage");
+		}
+		else if(electricity_unit>300){
+			document.write("High Usage");
+		}*/
+		//Take a day number (1–7) and print the weekday name.
+		var weekday;
+		weekday=parseInt(prompt("Enter a Number between 1-7:"));
+		if(weekday==1){
+			document.write("Monday");
+		}
+		else if(weekday==2){
+			document.write("Tuesday");
+		}
+		else if(weekday==3){
+			document.write("Wednesday");
+		}
+		else if(weekday==4){
+			document.write("Thursday");
+		}
+		else if(weekday==5){
+			document.write("Friday");
+		}
+		else if(weekday==6){
+			document.write("Saturday");
+		}
+		else if(weekday==7){
+			document.write("Sunday");
+		}
+		else if(weekday<1 || weekday>7){
+			document.write("Invalid Number");
+		}
+	</script>
+	
+
+</body>
+</html>

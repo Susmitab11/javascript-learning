@@ -1,0 +1,104 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Day 3 - Decision control statement_Logic-Building</title>
+</head>
+<body>
+	<script>
+	//problem 1: Movie ticket Pricing:
+	/*scenario: Base ticket price = ₹200
+	If age < 5 → Free ticket
+	Else if age 5–12 → Child ticket = 50% of base price
+	Else if age 13–59 → Adult ticket = full price
+	Else → Senior citizen ticket = 75% of base price*/
+	
+	/*var Base_ticket_price=200;
+	var age;
+	age=parseInt(prompt("Enter you age: "));
+	if(age<5){
+		document.write("Free Ticket");
+	}
+	else if(age<=12){
+		var ticketPrice=Base_ticket_price*0.50;
+		document.write("Child Ticket:" + ticketPrice);
+	}
+	else if(age<=59){
+		document.write("Adult ticket Price: "+ Base_ticket_price);
+	}
+	else{
+		var ticketPrice=Base_ticket_price*0.75;
+		document.write("Senior citizen ticket: "+ ticketPrice );
+	}*/
+	
+	//Problem 2:Library Late Fee
+	/*Days late = input by user
+	Fine per day:
+	If daysLate > 10 → ₹50 per day
+	Else if daysLate ≥ 6 → ₹20 per day
+	Else if daysLate ≥ 1 → ₹10 per day
+	Else → No fine (0)
+	Total fine = daysLate * finePerDay*/
+	
+	/*var days_late, finePerDay, totalFine;
+	days_late=parseInt(prompt("Enter a number of days Late: "));
+	if(days_late>10){
+		finePerDay=2;
+		totalFine= days_late*finePerDay;
+		document.write("Total fine for " + days_late + " days: "+ totalFine);
+	}
+	else if(days_late>=6){
+		finePerDay=4;
+		totalFine= days_late*finePerDay;
+		document.write("Total fine for " + days_late + " days: "+ totalFine);
+	}
+	else if(days_late>=1){
+		finePerDay=6;
+		totalFine= days_late*finePerDay;
+		document.write("Total fine for " + days_late + " days: "+ totalFine);
+	}
+	else{
+		document.write("No Fine");
+	}*/
+	
+	//Problem 3: Gym Membership Discount
+	//A gym offers discounts based on age and membership duration.
+	
+	var base_membership_fee=2000;
+	var age, duration,discount,discountAmount,final_payable_amount;
+	age=parseInt(prompt("Enter age: "));
+	
+	if (age<18){
+		document.write("You are not eligible for membership!");
+	}
+	else {
+		duration=parseInt(prompt("Enter a Membership duration: "));
+	if(duration>=12){
+	discount=30;
+	discountAmount=base_membership_fee*discount/100;
+	final_payable_amount=base_membership_fee-discountAmount;
+	document.write("The Final Amount after discount is: "+ final_payable_amount);
+		
+	}
+	else if(duration>=6){
+	discount=20;
+	discountAmount=base_membership_fee*discount/100;
+	final_payable_amount=base_membership_fee-discountAmount;
+	document.write("The Final Amount after discount is: "+ final_payable_amount);
+		
+
+	}
+	else if(duration>=3){
+	discount=10;
+	discountAmount=base_membership_fee*discount/100;
+	final_payable_amount=base_membership_fee-discountAmount;
+	document.write("The Final Amount after discount is: "+ final_payable_amount);
+		
+	}
+	else{
+		document.write("No discount");
+	}
+	}
+	</script>
+	
+</body>
+</html>

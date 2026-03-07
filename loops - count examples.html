@@ -1,0 +1,108 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Loops - Count Examples</title>
+</head>
+<body>
+	<script>
+		//problem 1: count even numbers.
+		/*var num=1;
+		var count=0
+		while(num<=20){
+			if(num%2==0){
+			count=count+1;  //instead of sum you have to do count = count+1.
+			}
+			num++;
+		}
+		document.write("Total Even Numbers are: " + count+"<br>");*/
+		
+		//problem 2: count numbers divisible by 3.
+		
+		/*var num=1;
+		var count=0;
+		while (num<=20){
+			if(num%3==0){
+			count=count+1;
+			}
+			num++;
+		}
+		document.write("Total numbers divisible by 3: "+count);*/
+		
+		//problem 3: count odd numbers.
+		/*var num=1;
+		var count=0;
+		while(num<=15){
+			if(num%2!==0){
+			count=count+1;
+			}
+			num++;
+		}
+		document.write("odd Count: "+ count);*/
+		
+		//problem 4: Count numbers divisible by 5.
+		/*var num=1;
+		var count=0;
+		while(num<=50){
+			if(num%5==0){
+				count=count+1;
+			}
+			num++;
+		}
+		document.write("count numbers divisible 5: "+count);*/
+		
+		//Problem 5: Two counters
+		/*var num=1;
+		var evenCount=0;
+		var oddCount=0;
+		while(num<=20){
+			if(num%2==0){
+				evenCount=evenCount+1;
+			}
+			else{
+				oddCount=oddCount+1;
+			}
+			num++;
+		}
+		document.write("Even Count: " +evenCount+"<br>");
+		document.write("Odd Count: " +oddCount+"<br>");*/
+		
+		//Problem 6: Count with skip. Skip 13 and count number divisible by 3.
+		/*var num=1;
+		var count=0;
+		while(num<=30){
+			num++;
+			if(num==13){
+				continue;
+			}
+			if(num%3==0){
+				count=count+1;
+			}
+		}
+		document.write("count of divisible by 3: "+count);*/
+		
+		//Problem 7: Loop 1 to 50.
+		var num=1;
+		var count3=0;
+		var count5=0;
+		var count7=0;
+		while(num<=50){
+			
+			if(num%3==0){
+				count3=count3+1;
+			}
+			if(num%5==0){
+				count5=count5+1;
+			}
+			if(num%7==0){
+				count7=count7+1;
+			}
+			num++;
+		}
+		document.write("Divisible by 3: "+ count3+"<br>");
+		document.write("Divisible by 5: "+ count5+"<br>");
+		document.write("Divisible by 7: "+ count7+"<br>");
+
+		
+	</script>
+<body>
+</html>

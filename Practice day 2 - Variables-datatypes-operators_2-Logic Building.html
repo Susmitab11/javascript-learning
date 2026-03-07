@@ -1,0 +1,140 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Practice day 2 - Variables-datatypes-operators_2-Logic Building</title>
+</head>
+<body>
+	<script>
+	//problem 1: Movie Ticket Wallet Check
+	/*You have some money in your wallet.
+	You want to buy movie tickets.
+	Each ticket has a price
+	You want to buy multiple tickets
+	After buying, you want to know:
+	Is money sufficient?
+	How much money remain
+	*/
+	/*var walletMoney, ticketCount,ticketPrice, totalCost, remainingMoney, isEnoughMoney;
+	walletMoney=2500;
+	ticketCount=4;
+	ticketPrice=250;
+	totalCost=ticketCount*ticketPrice;
+	document.write("Total Cost is: "+ totalCost+ "<br>");
+	remainingMoney= walletMoney-totalCost;
+	document.write("Total Remaining Money is: "+ remainingMoney + "<br>");
+	var isremainingMoney=walletMoney>=0;
+	document.write("can buy tickets: "+ isremainingMoney );*/
+	
+	//Problem 2: You go to a bookstore.
+	/* You have some money in your wallet
+	You want to buy books
+	Each book has the same price
+	The bookstore gives a special offer:
+	If the number of books you buy is odd, you get a fixed discount
+	
+	You want to find:
+	Total cost before discount
+	Final cost after discount (if applicable)
+	Remaining money
+	Whether you can afford the purchase*/
+	
+	/*var wallet=500;
+	var books=3;
+	var bookPrice=50;
+	var discount=10;
+	var totalBookPrice=books*bookPrice; // total cost before discount
+	document.write("Total Cost of Books are: "+ totalBookPrice+"<br>");
+	if (books%2==0){
+		finalCost=totalBookPrice;
+	}
+	else{
+	finalCost=totalBookPrice-discount;
+	}
+	document.write("Final Cost of the Books are: " + finalCost + "<br>");
+	var remainingMoney= wallet-finalCost;
+	if (remainingMoney>=0){
+		document.write("You can Purchase!");
+	}
+	else{
+		document.write("You can't Purchase!!");
+	}*/
+	
+	//problem 3: You are ordering food online.
+	/*Rules: You have some money in your wallet
+	You want to order multiple food items
+	Each food item has the same price	
+	The app gives a delivery offer:
+	If the total number of items is even, delivery is free
+	Otherwise, a fixed delivery charge is added
+	
+	You want to find:
+	Total food cost
+	Final amount to pay (including delivery if applicable)
+	Remaining money in wallet
+	Whether you can place the order*/
+	
+	/*var wallet=3000;
+	var foodItems=5;
+	var foodItemPrice=150;
+	var fixed_delivery_charge=15;
+	var totalFoodCost=foodItemPrice*foodItems;
+	document.write("Total Food Cost: " + totalFoodCost + "<br>");
+	if (foodItems%2==0){
+		final_amount=totalFoodCost;
+	}
+	else{
+		final_amount=totalFoodCost+fixed_delivery_charge;
+	}
+	document.write("Final amount is: "+ final_amount +"<br>" );
+	var remainingMoney=wallet- final_amount;
+	if(remainingMoney>=0){
+		document.write("Your Order is placed!!");
+	}
+	else{
+		document.write("Sorry. Your Order can't Placed!!");
+	}*/
+	
+	//Grocery Shopping with Multiple Rules
+	/*
+	You have some money in your wallet
+	You want to buy multiple grocery items
+	Each item has the same price
+	The store has two offers:
+	If the number of items is a multiple of 3, you get a fixed discount
+	If the number of items is even, you get free carry bag
+	Carry bag has a fixed cost if not free
+	
+	You want to determine:
+	Total cost before discount
+	Final payable amount (after discount and carry bag cost)
+	Remaining money
+	Whether the purchase is possible
+	*/
+	
+	var wallet=3000;
+	var multipleGroceryItem=10;
+	var groceryItemPrice=60;
+	var fixed_discount=15;
+	var total_cost=multipleGroceryItem*groceryItemPrice;
+	document.write("Total Cost is: " + total_cost +"<br>");
+	if (multipleGroceryItem%3==0){
+		final_payable_amount=total_cost - fixed_discount;
+	}
+	else{
+		final_payable_amount=total_cost;
+	}
+	if (multipleGroceryItem %2!= 0) {
+    final_payable_amount = final_payable_amount + carry_bag_cost;
+	}
+	document.write("Final Payble Amount: " + final_payable_amount+ "<br>");
+	var Remaining_Money=wallet - final_payable_amount;
+	document.write("Remaining Money is: " + Remaining_Money + "<br>");
+	if(Remaining_Money>=0){
+		document.write("Purchase is Possible!!");
+	}
+	else{
+		document.write("Purchase is not Possible!!");
+	}
+	</script>
+</body>
+</html>

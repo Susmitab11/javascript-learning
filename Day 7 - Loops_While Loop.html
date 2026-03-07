@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Day 7 - Loops_While Loop</title>
+</head>
+<body>
+	<script>
+	//problem 1:Print numbers from 1 to 5.
+	/* write in words
+	start = number = 1
+	condition = continue while number is not less than equal to 5
+	update = print numbers increased by 1
+	*/
+	/*var number;
+	number=1;
+	
+	while(number<=5){
+		document.write(number+"<br>");
+		number++;
+	}*/
+	
+	/*problem 2:You have a variable sum starting at 0
+	Keep asking the user for a number and add it to sum
+	Stop when sum reaches or exceeds 20
+	After each input, print the current sum
+	Finally, print "Target reached!"*/
+	
+	/*var sum=0;
+	var target=20;
+	while(sum<target){
+	user=parseInt(prompt("Enter a Number: "));
+		sum=sum+user;
+		document.write(sum+"<br>")
+	}
+	document.write("Target reached!!!");*/
+	
+	//Problem 3: Wallet Balance.
+	/*You have ₹500 in your wallet.
+	Each time you go out, you enter how much money you spent.
+	You keep spending money until your wallet balance becomes 0 or less.
+	After each spend, print the remaining balance.
+	At the end, print "Wallet empty".*/
+	
+	/*var wallet_balance=500;
+	
+	while(wallet_balance>0){
+		var user=parseInt(prompt("how much did you spend?: "));
+		wallet_balance=wallet_balance-user;
+		document.write("Remaining Money is: "+ wallet_balance+"<br>");
+	}
+	document.write("Wallet empty!!"+"<br>");*/
+	
+	//problem 4: Steps Goal
+	/*Your goal is 10,000 steps
+	User enters steps walked each time
+	Keep adding to total_steps until it ≥ 10,000
+	Print total_steps after each entry
+	Print "Goal achieved" when done*/
+	
+	/*var goal=10000;
+	var totalSteps=0;
+	while(totalSteps<goal){
+		var user=parseInt(prompt("Enter steps walked each time: "));
+		totalSteps=totalSteps+user;
+		document.write("Total steps after each entry: " +totalSteps+ "<br>");	
+	}
+	document.write("Goal achieved!!");*/
+	
+	//problem 5: Coffee Mug
+	/* A coffee mug starts with 300 ml of coffee
+	Each time, the user drinks some amount (ml)
+	Subtract the amount from the mug
+	After each sip, print remaining coffee
+	Stop when coffee becomes 0 or less
+	Finally, print "Mug empty"*/
+
+	/*var coffee_mug=300;
+	while(coffee_mug >= 0){
+		user= parseInt(prompt("How much amount of coffee you have drink: "));
+		coffee_mug= coffee_mug - user;
+		document.write("After Each sip, remaining coffee is: " + coffee_mug + "<br>");
+	}
+	document.write("Mug empty");*/
+	
+	//problem 6: Phone Storage
+	/*
+	Phone storage starts at 1000 MB free
+	Each time, the user installs an app and enters how much space it uses
+	Subtract that space from available storage
+	After each install, print remaining storage
+	Stop when storage becomes 0 or less
+	Finally print: "Storage full"
+		*/
+	/*var pStorage, user;
+	pStorage=1000
+	
+	while(pStorage>0){
+		user=parseInt(prompt("Enter how much space you have uses: "));
+		pStorage=pStorage - user;
+		document.write("After each install, remaining Storage is: " + pStorage + "<br>");
+	}
+	document.write("Storage full");*/
+	
+	//problem 7: Car fuel
+	/*Car starts with 50 liters of fuel
+	Each time, user enters fuel used for a trip
+	Subtract it from fuel
+	After each trip, print remaining fuel
+	Stop when fuel becomes 0 or less
+	Finally print: "Fuel empty"*/
+	
+	/*var fuel;
+	fuel= 50;
+	while(fuel >0){
+		user=parseInt(prompt("Enter how much fuel you used: "));
+		fuel= fuel - user;
+		document.write("After Each trip, fuel is used: " + fuel + "<br>");
+	}
+	document.write("Fuel Empty");*/
+	
+	//problem 8: Water Tank Filling
+	/*
+	Start: Tank has 0 liters
+	Goal: Tank capacity is 100 liters
+	Action: Each time user pours some water
+	Stop Condition: Continue while tank is less than 100 liters
+	Change: Add poured water to tank
+	After each pour: Print current water level
+	Finally: Print "Tank full"
+	*/
+	
+	/*var tank, tank_capacity, user;
+	tank=0;
+	tank_capacity=100;
+	while(tank < tank_capacity){
+		user=parseInt(prompt("Enter how much water you have add: "));
+		tank=tank+user; // user input takes control change;
+		
+		document.write("After each pour water, current water level: " + tank + "<br>");
+	}
+	document.write("Tank Full");*/
+	
+	//problem 9: Countdown timer
+	/* 
+	Start: Timer starts at 10 seconds
+	Stop Condition: Continue while timer is greater than 0
+	Change: Decrease timer by 1 each loop
+	After each step: Print current timer value
+	Finally: Print "Time up"
+	*/
+	
+	var timer;
+	timer=10;
+	while(timer > 0){
+		document.write("Current timer value: "+ timer + "<br>");
+		timer--; //Automatic decrement/increment, where we didnt ask the user to control the change;
+	}
+	document.write("Time Up");
+	</script>
+</body>
+</html>

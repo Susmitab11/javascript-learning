@@ -1,0 +1,45 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>decision_control_statement_4</title>
+</head>
+<body>
+	<script>
+	//Take username and password.
+	/*var uname, password, correct_uname, correct_paasword;
+	 correct_uname="admin"
+	 correct_paasword=1234;
+	uname=prompt("Enter Username: ");
+	password=parseInt(prompt("Enter password: "));
+	if(uname==correct_uname){
+		if(password==correct_paasword){
+			document.write("Login Successfully!!")
+		}
+		else{
+			document.write("Wrong Password");
+		}
+	}
+	else{
+		document.write("User is not found!!");
+	}*/
+	
+	//ATM Withdrawal;
+	var enteredpin, balance, withdrawlamount,correctpin;
+	correctpin=4568;
+	balance=10000;
+	enteredpin=parseInt(prompt("Enter a pin: "));
+	withdrawlamount=parseInt(prompt("Enter withdrawl amount:"));
+	if(enteredpin==correctpin){
+		if(withdrawlamount<balance){
+			document.write("Withdrwal Success");
+		}
+		else{
+			document.write("Insuffecient balance!!");
+		}
+	}
+	else{
+		document.write("Entered Pin is Incorrect!!");
+	}
+	</script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Day_6 - conditional_statement_Practice 7-10</title>
+</head>
+<body>
+	<script>
+	//Problem 7: Loan Approval
+	/*
+	Rules:
+	If age < 18 → Loan denied
+	Else (age ≥ 18):
+	If salary >= 50,000 && existingDebts == 0 → Loan approved
+	Else if salary >= 50,000 && existingDebts > 0 → Conditional approval
+	Else if salary < 50,000 && existingDebts == 0 → Small loan approved
+	Else → Loan denied
+	
+	Boundary conditions:
+	age = 18
+	salary = 50,000
+	existingDebts = 0
+	*/
+	/*var age, salary, existingDebts;
+	age=parseInt(prompt("Enter age: "));
+	if (age>=18){
+	salary=parseInt(prompt("Enter your salary: "));
+	existingDebts=parseInt(prompt("Enter the number of Existing Debts: "));
+		if(salary>=50000){ // this salary has one more condiontion check if the salary is 
+		//greater than or less than 50k which is  check existing debts if 0 or not.
+		
+			if (existingDebts==0){
+				document.write("Loan Approved");
+			}
+			else{
+				document.write("Conditional approval");
+			}
+		}
+		else{
+			if(existingDebts==0){
+				document.write("Small Loan approved");
+			}
+			else{
+				document.write("Loan Denied");
+			}
+		}	
+	}
+	else{
+		document.write("You are below 18, hence Loan has denied.");
+	}*/
+	
+	//problem 8: Discount eligibility
+	/* An online store gives discounts based on age, membership status, and total purchase amount.
+	
+	Rules:
+	If age < 18 → no discount
+	Else (age >= 18):
+	If membership == 1 AND purchaseAmount >= 1000 → 20% discount
+	Else if membership == 1 OR purchaseAmount >= 2000 → 10% discount
+	Else → no discount
+
+	Boundary conditions:
+	age = 18
+	purchaseAmount = 1000
+	purchaseAmount = 2000
+	membership = 0 or 1
+	*/
+	/*var age, purchaseAmount,membership,discount,final_amount,discountAmount;
+	age=parseInt(prompt("Enter age: "));
+	if(age >=18){
+	membership=parseInt(prompt("Enter your membership status(1=active, 0=inactive): "));
+	purchaseAmount=parseInt(prompt("Enter purchase amount: "));
+		if(membership==1 && purchaseAmount>=1000){
+			discount=20;
+			discountAmount=purchaseAmount*discount/100;
+			final_amount=purchaseAmount - discountAmount;
+			document.write("Final Amount after discount: "+ final_amount);
+		}
+		else{
+			if (membership==1||purchaseAmount>=2000){
+				discount=10;
+				discountAmount=purchaseAmount*discount/100;
+				final_amount=purchaseAmount - discountAmount;
+				document.write("Final Amount after discount: "+ final_amount);
+			}
+			else{
+				document.write("No discount");
+			}
+		}
+	}
+	else{
+		document.write("You are below 18, hence no Discount");
+	}*/
+	
+	//problem 9: A company provides priority access to users based on age, subscription, and account balance.
+	/* Rules (read slowly)
+
+	If age < 18 → Access Denied
+	Else (age >= 18):
+	If subscription == 1 AND balance >= 1000 → VIP Access
+	Else if subscription == 1 OR balance >= 3000 → Priority Access
+	Else if balance >= 500 → Standard Access
+	Else → Access Denied
+	
+	Boundary conditions (very important)
+	age = 18
+	balance = 500
+	balance = 1000
+	balance = 3000
+	subscription = 0 / 1
+	*/
+	/*var age,subscription,balance;
+	age=parseInt(prompt("Enter age: "));
+	if(age>=18){
+	subscription=parseInt(prompt("Enter Subscription status(1=Active, 0=inactive):"));
+	balance=parseInt(prompt("Enter your current balance: "));
+		if(subscription ==1&& balance>=1000){
+			document.write("VIP Access");
+		}
+		else if(subscription ==1|| balance>=3000){
+			document.write("Priority Access");
+		}
+		else if(balance>=500){
+			document.write("Standard Access");
+		}
+		else{
+			document.write("Access Denied");
+		}
+	}
+	else{
+		document.write("You are below 18, hence access denied");
+	}*/
+	
+	//problem 10: A student is allowed to enter the exam hall based on age, admit card status, fees, and arrival time.
+	/*
+	Else (age ≥ 18):
+	If hasAdmitCard == 1 AND feesPaid == 1 AND arrivalTime <= 9
+	→ Entry allowed
+	Else if hasAdmitCard == 1 AND feesPaid == 1 AND arrivalTime > 9 AND arrivalTime <= 9:30
+	→ Late entry with penalty
+	Else if hasAdmitCard == 1 AND feesPaid == 0
+	→ Fees pending – entry denied
+	Else
+	→ Entry denied
+	
+	Boundary conditions (very important)
+	age = 18
+	arrivalTime = 9
+	arrivalTime = 9:30 (you’ll need to think how to represent this)
+	admit card present but fees not paid
+	
+	*/
+	var age,hasAdmitCard,arrivalTime,feesPaid;
+	age=parseInt(prompt("Enter age: "));
+	if(age>=18){
+	hasAdmitCard=parseInt(prompt("Admit Card(1- yes, 0-NO): "));
+	arrivalTime=parseInt(prompt("what time you have arrive(HHMM): "));
+	feesPaid=parseInt(prompt("do you fees paid(1- yes, 0- No): "));
+	
+		if(hasAdmitCard==1 && feesPaid==1 && arrivalTime<=900){
+			document.write("Entry Allowed");
+		}
+		else if(hasAdmitCard==1 && feesPaid==1 && arrivalTime>=900 &&arrivalTime<=930){
+			document.write("Late entry with penalty");
+		}
+		else if(hasAdmitCard==1 && feesPaid==0){
+			document.write("Entry Denied - fees not paid");
+		}
+		else{
+			document.write("Entry denied");
+		}
+	}
+	else{
+		document.write("You are below 18, entry denied");
+	}
+	</script>
+</body>
+</html>
